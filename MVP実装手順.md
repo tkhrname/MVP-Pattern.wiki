@@ -15,3 +15,6 @@
 
 ### ViewController
 - 初期化処理(Injectという名前で)presenterを渡す
+
+Viewは完全に受け身になる。
+実際のViewがなくてもPresenterのテストができる。
